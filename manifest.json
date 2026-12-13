@@ -1,0 +1,25 @@
+{
+  "name": "Sổ Tay Cá Nhân",
+  "short_name": "Sổ Tay",
+  "description": "Ứng dụng Nhật ký kèm ảnh, Chi tiêu tháng tự động trừ ngân sách và Bảng thu tiền riêng theo ngày.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
